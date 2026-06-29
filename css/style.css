@@ -1,0 +1,274 @@
+body {
+font-family: Barlow Condensed, sans-serif;
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html {
+scroll-behavior: smooth;
+}
+
+.page-one{
+    width: 100%;
+    height: 100vh;
+    background-color:#3E3E3E ;
+}
+header{
+    width: 100%;
+    height: 80px;
+    background-color:#3E3E3E ;
+    border-bottom: 2px solid white;
+}
+header .logo{
+    width: 30%;
+    float: left;
+}
+header .links{
+    width: 70%;
+    float: left;
+}
+header .logo img{
+    width: 20%;
+    padding-left: 20px;
+    margin-top: 15px;
+    margin-left: 40px;
+}
+header .links ul li{
+    float: right;
+    margin-right: 40px;
+    list-style: none;
+    margin-top: 15px;
+}
+header .links ul li a{
+    text-decoration: none;
+    color: aliceblue;
+    font-size: 18px;
+}
+
+.main-page{
+    width: 100%;
+    margin: auto;
+    margin-top: 30px;
+}
+
+.main-page .main{
+    width: fit-content;
+    margin: auto;
+}
+.main-page .main img{
+    margin-left: 100px;
+}
+.main-page .main .text{
+    text-align: center;
+}
+.main-page .main .text h1{
+    font-weight: 700;
+    font-size: 40px;
+    margin: 15px 0;
+    letter-spacing: 1.5px;
+    color: aliceblue;
+
+}
+.main-page .main .text p{
+color: aliceblue;
+font-size:17px;
+font-weight: 500;
+}
+
+#about{
+    background-color:#73281A ;
+    width: 100%;
+    overflow: auto;
+    padding-block: 50px;
+}
+
+
+.parent{
+    width: 90%;
+    margin: auto;
+
+}
+.parent .text{
+    width: 40%;
+    float: left;
+    margin-top: 50px;
+    text-align: center;
+    color: aliceblue;
+}
+.parent .text h2{
+    font-size: 50px;
+    font-weight:bolder;
+    letter-spacing: 1.5px;
+}
+.parent .text h6{
+    font-size: 15px;
+    opacity: .8;
+    margin-top: 30px;    
+
+}
+.parent .text p{
+    text-align: left;
+    line-height: 2;
+    opacity: .8;
+    word-spacing: 3px;
+    margin-top: 60px;
+}
+.parent .text p span{
+    background-color: #FF894F;
+    padding: 5px;
+    border-radius: 5px;
+    color: black;
+}
+
+.parent .img{
+    width: 60%;
+    float: left;
+    margin-top: 10px;
+    margin-left: px;
+}
+.parent .img img{
+    width: 90%;
+    border-radius: 20px;
+    margin-left: 50px;
+}
+
+#menu{
+    width: 100%;
+    overflow: auto;
+    background-color: #3E3E3E;
+    padding-block: 50px;
+}
+.menu-parent{
+    width: 90%; 
+    background-color: #3E3E3E;
+    height: auto;
+    margin: auto;
+}
+.menu-parent h2{
+    text-align: center;
+    /* margin-bottom: 20px; */
+}
+.menu-parent .items{
+    width: 100%;
+    margin: auto;
+}
+.menu-parent .items .item{
+    width: 50%;
+    margin-bottom: 20px;
+    float: left;
+}
+.menu-parent .items .item img{
+    width: 90%;
+    margin-top: 10px;
+    margin-left: 30px;
+    border-radius: 5px;
+}
+.menu-parent .items .item h3{
+    text-align: center;
+    color: aliceblue;
+    margin-top: 10px;
+
+}
+.menu-parent .items .item .ingredient{
+    width: 80%;
+    margin: auto;
+}
+.menu-parent .items .item .ingredient ul {
+    list-style:square ;
+    margin-top: 20px;
+}
+
+.menu-parent .items .item .ingredient ul li{
+    float: left;
+    margin-right: 40px;
+    margin-bottom: 10px;
+    color: aliceblue;
+}
+
+#book-now{
+    background-color: #73281A;
+    padding-block: 50px;
+}
+#book-now .form{
+    width: 50%;
+    margin: auto;
+}
+#book-now form {
+    width:100%;
+    margin: auto;
+    margin-left: 100px;
+}
+#book-now .form h2{
+    width: 80%;
+    text-align: center;
+}
+
+#book-now .form div{
+    margin-bottom: 30px;
+}
+#book-now .form div label{
+    width: 100%;
+}
+
+#book-now .form div input{
+    width: 70%;
+    margin: auto;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 10px;
+    border: none;
+
+}
+#book-now .form div textarea{
+    width: 70%;
+    margin: auto;
+
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 10px;
+    border: none;
+    resize: none;
+}
+#book-now .form div button{
+    width: 70%;
+    margin: auto;
+
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 10px;
+    background-color: transparent;
+    font-size: 20px;
+    color: aliceblue;
+    text-transform: capitalize;
+    border: 2px solid whitesmoke;
+}
+#menu .menu-parent h2,
+#book-now .form form h2{
+    color: aliceblue;
+    font-size: 40px;
+    margin-bottom: 20px;
+
+}
+footer{
+    padding: 20px 0;
+    background-color: #3E3E3E;
+}
+footer p{
+    text-align: center;
+    color: aliceblue;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
